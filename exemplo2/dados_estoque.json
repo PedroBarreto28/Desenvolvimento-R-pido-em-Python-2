@@ -1,0 +1,17 @@
+[
+    {
+        "produto": "Notebook Gamer",
+        "quantidade": 4,
+        "valor": 4500.00
+    },
+    {
+        "produto": "Headset Bluetooth",
+        "quantidade": 10,
+        "valor": 199.90
+    },
+    {
+        "produto": "Cadeira Escritório",
+        "quantidade": 6,
+        "valor": 950.75
+    }
+]

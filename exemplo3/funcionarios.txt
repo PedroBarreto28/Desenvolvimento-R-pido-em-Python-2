@@ -1,0 +1,10 @@
+Carlos Silva,Financeiro
+Mariana Souza,RH
+João Pereira,TI
+Fernanda Lima,Marketing
+Lucas Oliveira,Logística
+Amanda Ferreira,Jurídico
+Gabriel Martins,Suporte
+Camila Ribeiro,Atendimento
+Bruno Carvalho,Operacional
+Larissa Gomes,Qualidade
